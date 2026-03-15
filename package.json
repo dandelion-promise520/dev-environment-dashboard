@@ -1,0 +1,50 @@
+{
+  "name": "dev-environment-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vue-tsc --noEmit && vite build",
+    "check": "bun fmt && bun lint:fix && bun spellcheck",
+    "commit": "git-cz",
+    "dev": "vite",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "preview": "vite preview",
+    "spellcheck": "cspell src/**/*.*",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-opener": "^2",
+    "commitizen": "^4.3.1",
+    "commitlint": "^20.4.4",
+    "cspell": "^9.7.0",
+    "cz-git": "^1.12.0",
+    "husky": "^9.1.7",
+    "tailwindcss": "^4.2.1",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^20.4.4",
+    "@commitlint/config-conventional": "^20.4.4",
+    "@tauri-apps/cli": "^2",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "code-inspector-plugin": "^1.4.4",
+    "oxfmt": "^0.40.0",
+    "oxlint": "^1.55.0",
+    "typescript": "~5.6.2",
+    "vite": "^8.0.0",
+    "vue-tsc": "^2.1.10"
+  },
+  "config": {
+    "commitizen": {
+      "path": "cz-git",
+      "useEmoji": true
+    }
+  }
+}

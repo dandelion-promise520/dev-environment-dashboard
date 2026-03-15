@@ -1,0 +1,41 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["import", "typescript", "unicorn", "vue"],
+  "env": { "browser": true },
+  "settings": { "custom": { "option": true } },
+  "rules": {
+    "eqeqeq": "warn",
+    "import/no-cycle": "error",
+    "vue/component-name-in-template-casing": ["error", "PascalCase"],
+    "vue/component-definition-name-casing": ["error", "PascalCase"],
+    "vue/no-v-html": "warn",
+    "vue/require-v-for-key": "error",
+    "vue/no-use-v-if-with-v-for": "error",
+    "vue/return-in-computed-property": "error",
+    "vue/no-side-effects-in-computed-properties": "error",
+    "vue/no-mutating-props": "error",
+    "vue/no-setup-props-destructure": "warn",
+    "vue/prefer-separate-static-class": "warn",
+    "vue/no-template-shadow": "error",
+    "vue/no-dupe-keys": "error",
+    "vue/no-duplicate-attr-inheritance": "error",
+    "vue/no-parsing-error": "error",
+    "vue/no-reserved-component-names": "error",
+    "vue/require-explicit-emits": "error",
+    "vue/require-prop-types": "error",
+    "vue/require-default-prop": "warn",
+    "vue/require-prop-type-constructor": "error",
+    "@typescript-eslint/no-explicit-any": "warn",
+    "@typescript-eslint/no-unused-vars": [
+      "error",
+      { "argsIgnorePattern": "^_", "varsIgnorePattern": "^_" }
+    ]
+  },
+  "overrides": [
+    {
+      "files": ["*.test.ts", "*.spec.ts"],
+      "rules": { "@typescript-eslint/no-explicit-any": "off" }
+    },
+    { "files": ["*.vue"], "rules": { "vue/multi-word-component-names": "off" } }
+  ]
+}
