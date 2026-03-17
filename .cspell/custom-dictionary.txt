@@ -4,6 +4,7 @@ devicon
 iconify
 qlementine
 Sider
+tanstack
 tauri
 unmaximize
 vite

@@ -1,25 +1,20 @@
 <script setup lang="ts">
-  import { onMounted, ref } from 'vue';
+  import { useQuery } from '@tanstack/vue-query';
 
-  import { getNvmList, getNvmAvailable } from '@/api';
-  import { getNodeVersion } from '@/api/runtime';
+  import { getNodeVersion } from '@/api';
 
-  const nvmList = ref('');
-  const nvmAvailableList = ref('');
-  const nodeVersion = ref('');
-
-  onMounted(async () => {
-    nvmList.value = await getNvmList();
-    nvmAvailableList.value = await getNvmAvailable();
-    nodeVersion.value = await getNodeVersion();
+  const { data: nodeVersion, isLoading } = useQuery({
+    queryKey: ['nvmList'],
+    queryFn: async () => {
+      const res = await getNodeVersion();
+      return res;
+    },
   });
 </script>
 
 <template>
   <main>
-    <div>当前node版本：{{ nodeVersion }}</div>
-    <div>当前可用node版本：{{ nvmList }}</div>
-    <div>可下载node版本：{{ nvmAvailableList }}</div>
+    <div v-if="!isLoading">当前node版本：{{ nodeVersion }}</div>
   </main>
 </template>
 
