@@ -1,3 +1,9 @@
+antdv
 Avenir
+devicon
+iconify
+qlementine
+Sider
 tauri
+unmaximize
 vite

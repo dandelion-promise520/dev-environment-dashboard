@@ -1,7 +1,7 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+  import { Layout } from './Layout';
+</script>
 
 <template>
-  <main class="flex h-dvh items-center justify-center bg-pink-200">
-    <div>你好tauri</div>
-  </main>
+  <Layout />
 </template>

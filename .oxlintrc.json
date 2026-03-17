@@ -6,6 +6,8 @@
   "rules": {
     "eqeqeq": "warn",
     "import/no-cycle": "error",
+    "import/no-duplicates": "error",
+    "import/no-unused-modules": ["error", { "unusedExports": true }],
     "vue/component-name-in-template-casing": ["error", "PascalCase"],
     "vue/component-definition-name-casing": ["error", "PascalCase"],
     "vue/no-v-html": "warn",
