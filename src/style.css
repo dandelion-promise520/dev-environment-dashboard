@@ -1,6 +1,7 @@
 @import 'tailwindcss';
 @import '@antdv-next/tailwind/theme.css';
 
+/* 自定义字体 */
 @font-face {
   font-family: 'MapleMono';
   src: url('@/assets/fonts/MapleMono-NF-CN.ttf') format('truetype');

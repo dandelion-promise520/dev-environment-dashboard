@@ -33,9 +33,9 @@
   const items: MenuItemType[] = [
     { key: '/', icon: () => h(Icon, { icon: 'material-icon-theme:nodejs-alt' }), label: 'Node版本' },
     {
-      key: '/NpmPackage',
-      icon: () => h(Icon, { icon: 'material-icon-theme:npm' }),
-      label: 'Node全局依赖',
+      key: '/Bun',
+      icon: () => h(Icon, { icon: 'devicon:bun' }),
+      label: 'Bun版本',
     },
   ];
 </script>

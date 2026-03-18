@@ -1,7 +1,7 @@
 <script setup lang="ts">
   import { useQuery } from '@tanstack/vue-query';
 
-  import { getNodeVersion } from '@/api';
+  import { getNodeVersion } from '../api';
 
   const { data: nodeVersion, isLoading } = useQuery({
     queryKey: ['nvmList'],
